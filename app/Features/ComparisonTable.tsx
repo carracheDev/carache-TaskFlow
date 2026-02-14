@@ -87,8 +87,31 @@ export default function FeaturesGrid() {
           </p>
         </div>
 
-        {/* Table */}
-        <div className="overflow-x-auto rounded-lg border border-primary/10">
+        {/* Mobile cards version (stacked) */}
+        <div className="sm:hidden">
+          {comparisonData.map((item) => (
+            <div key={item.name} className="card mb-4 p-4">
+              <h4 className="font-semibold mb-2">{item.name}</h4>
+              <div className="grid grid-cols-3 gap-2 text-center text-sm">
+                <div>
+                  <span className="block font-medium">TaskFlow</span>
+                  {getStatusIcon(item.taskflow)}
+                </div>
+                <div>
+                  <span className="block font-medium">Trello</span>
+                  {getStatusIcon(item.trello)}
+                </div>
+                <div>
+                  <span className="block font-medium">Asana</span>
+                  {getStatusIcon(item.asana)}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* Table (desktop) */}
+        <div className="hidden sm:block overflow-x-auto rounded-lg border border-primary/10">
           <Table className="border-separate border-spacing-y-3 min-w-full card">
 
   <TableHeader>

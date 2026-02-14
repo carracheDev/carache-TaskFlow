@@ -65,7 +65,7 @@ const FooterColumn = ({
   </div>
 );
 
-export default function Footer() {
+export default function Footer({ className }: { className?: string }) {
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
@@ -97,7 +97,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-primary/10 bg-surface/50">
+    <footer className={`border-t border-primary/10 bg-surface/50 ${className || ""}`}>
       <div className="container py-12 flex flex-col gap-5">
         
         {/* Logo + Description */}

@@ -214,8 +214,9 @@ export default function Pricinghero() {
 
                 {/* FAQ PRICING */}
 
-
-                <FAQPreview />
+                <div className="w-full flex justify-center">
+                  <FAQPreview />
+                </div>
 
                 {/* GARANTIE */}
 

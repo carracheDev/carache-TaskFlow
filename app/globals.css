@@ -1,8 +1,12 @@
 @import "tailwindcss";
 
 /* =========================
-   THEME TOKENS
+   THEME TOKENS & SPACING
 ========================= */
+:root {
+  --spacing-section: 4rem; /* default vertical padding for sections */
+}
+
 @theme {
   /* Dark Mode */
   --color-background: #0A0118;          /* Violet très profond presque noir */

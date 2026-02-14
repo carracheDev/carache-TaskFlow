@@ -62,10 +62,8 @@ export default function FAQPreview(){
                 ))}
             </Accordion>
             
-            {/* Lien "Voir toutes les questions" */}
-            <div className="text-center mt-8">
-                <Link href="/faq" className="mt-4 text-primary text-center justify-center items-center">Voir toutes les questions →</Link>
-            </div>
+            {/* Lien supprimé, FAQ complète accessible via composant ailleurs */}
+            {/* Si vous souhaitez rediriger quelque part, changez le href ici */}
         </div>
     </div>
 </section>

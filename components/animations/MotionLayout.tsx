@@ -25,7 +25,7 @@ export default function MotionLayout({ children }: { children: React.ReactNode }
         animate="enter"
         exit="exit"
         variants={pageVariants as any}
-        className="min-h-screen"
+        className="min-h-full"
       >
         {children}
       </motion.div>

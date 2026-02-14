@@ -25,13 +25,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr">
-      <body>
+      <body className="flex flex-col min-h-screen">
         <ToastProvider>
           <Navbar />
-          <MotionLayout>
-            {children}
-          </MotionLayout>
-          <Footer />
+          <main className="flex-grow pb-24">
+            <MotionLayout>
+              {children}
+            </MotionLayout>
+          </main>
+          <Footer className="mt-12" />
           <Toaster />
         </ToastProvider>
       </body>

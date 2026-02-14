@@ -5,7 +5,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const faqData = [
+export const fullFaqData = [
     {
         question: "Comment fonctionne l'essai gratuit ?",
         reponse: "14 jours gratuits, sans carte bancaire requise. Vous pouvez annuler à tout moment sans frais. Accès complet à toutes les fonctionnalités Pro pendant la période d'essai."
@@ -40,18 +40,16 @@ const faqData = [
     }
 ];
 
-export default function FAQPage() {
+export default function FullFAQ() {
     return (
         <section className="section py-20">
             <div className="container">
                 <div className="max-w-3xl mx-auto flex flex-col gap-2">
-                    {/* Titre centré */}
                     <h1 className="text-center text-3xl md:text-4xl lg:text-5xl font-bold text-gradient mb-12">
                         Questions fréquentes
                     </h1>
-                    {/* Accordion */}
                     <Accordion type="single" collapsible className="w-full flex flex-col gap-2">
-                        {faqData.map((faq, index) => (
+                        {fullFaqData.map((faq, index) => (
                             <AccordionItem
                                 value={`item-${index}`}
                                 key={index}
@@ -63,7 +61,9 @@ export default function FAQPage() {
                                     >
                                         {faq.question}
                                     </AccordionTrigger>
-                                    <AccordionContent className="text-md">{faq.reponse}</AccordionContent>
+                                    <AccordionContent className="text-md">
+                                        {faq.reponse}
+                                    </AccordionContent>
                                 </div>
                             </AccordionItem>
                         ))}

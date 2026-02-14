@@ -25,7 +25,7 @@ const faqItems = [
 
 export default function ContactFAQ() {
   return (
-    <section className="section bg-surface/30">
+    <section className="section bg-surface/30 mb-24">
       <div className="container max-w-3xl">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gradient">
