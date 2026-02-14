@@ -49,6 +49,7 @@
 html, body {
   width: 100%;
   height: 100%;
+  overflow-x: hidden; /* avoid accidental horizontal scroll on small devices */
 }
 
 body {
@@ -110,6 +111,7 @@ p {
   max-width: 1280px;
   margin-inline: auto;
   padding-inline: 1rem;
+  overflow-x: hidden; /* ensure child elements can't break out */
 }
 
 @media (min-width: 768px) {
